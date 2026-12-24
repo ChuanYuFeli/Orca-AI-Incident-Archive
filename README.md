@@ -230,3 +230,21 @@ This archive records **only publicly disclosed events**. It contains no undisclo
 | **Observability** | Prometheus + Grafana, OpenTelemetry |
 | **CI/CD** | GitHub Actions, Helm |
 | **Infra** | AWS (EKS, RDS, S3) |
+
+
+## API Reference
+
+Full API documentation is available at:
+
+- **Production**: https://Orca-AI-Incident-Archive.example.com/api/docs
+- **Local dev**: `http://localhost:8080/v3/api-docs`
+
+### Quick Examples
+```bash
+# Get items
+curl -H 'Authorization: Bearer $TOKEN' https://Orca-AI-Incident-Archive.example.com/api/v1/items
+
+# Create item
+curl -X POST -H 'Content-Type: application/json' \
+  -d '{"name":"test"}' https://Orca-AI-Incident-Archive.example.com/api/v1/items
+```
